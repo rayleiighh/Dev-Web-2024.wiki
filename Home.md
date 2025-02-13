@@ -1,13 +1,14 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [14] - Projet [Suiveur de consommation d'appareil électrique]
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Ben Lhaj Rayane | rayleiighh | [Lien US] | [Lien US] 
+El Mazani Mohamed Mokhtar | mm-elmazani | [Lien US] | [Lien US] 
+Aktamirov Khasan | [pseudo] | [Lien US] | [Lien US] 
+Amaury Hippolyte | [pseudo] | [Lien US] | [Lien US] 
+Zebiri Saad | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
