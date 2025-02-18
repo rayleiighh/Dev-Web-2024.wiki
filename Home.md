@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Ben Lhaj Rayane | rayleiighh | [Lien US] | [Lien US] 
 El Mazani Mohamed Mokhtar | mm-elmazani | [Lien US] | [Lien US] 
 Aktamirov Khasan | [pseudo] | [Lien US] | [Lien US] 
-Amaury Hippolyte | [pseudo] | [Lien US] | [Lien US] 
+Amory Hippolyte | mugino-poply | [Lien US] | [Lien US] 
 Zebiri Saad | [pseudo] | [Lien US] | [Lien US] 
 
 
