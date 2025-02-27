@@ -8,7 +8,7 @@ Ben Lhaj Rayane | rayleiighh | [Lien US] | [Lien US]
 El Mazani Mohamed Mokhtar | mm-elmazani | [Lien US] | [Lien US] 
 Aktamirov Khasan | dekubruu | [Lien US] | [Lien US] 
 Amory Hippolyte | mugino-poply | [Lien US] | [Lien US] 
-Zebiri Saad | [SaadKzs] | [Lien US] | [Lien US] 
+Zebiri Saad | SaadKzs | [Lien US] | [Lien US] 
 
 
 ## Description du projet
