@@ -13,25 +13,51 @@ Zebiri Saad | SaadKzs | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Ce projet consiste en la conception et la réalisation d'un appareil électronique permettant de suivre la consommation électrique de plusieurs appareils du quotidien. L'objectif est de collecter ces données et de les transmettre à une application web et mobile pour une consultation en temps réel.
+
+- Besoin : Optimiser la consommation énergétique et fournir une visualisation détaillée aux utilisateurs.
+
+- Client / Utilisateurs cibles : Particuliers et professionnels souhaitant surveiller et gérer leur consommation énergétique.
+
+- Maquettes principales : ...
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+- Backend :
+
+   - Node.js avec Express.js pour la gestion des API.
+
+   - MongoDB comme base de données principale.
+
+- Frontend :
+
+   - React.js pour l’application web.
+
+- Électronique embarquée :
+
+   - Raspberry Pi Pico W pour la collecte et la transmission des données.
+
+   - Capteurs de mesure de consommation électrique (ACS712).
+
+   - PCB personnalisé pour intégrer le microcontrôleur et les capteurs.
+
+Communication :
+
+   - Wi-Fi via Raspberry Pi Pico W pour envoyer les données vers Firebase.
+
+   - Protocole MQTT ou REST API pour la transmission des données.
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+URL du site web : [Accès au site du projet](https://url_to_fill)
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
-* [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
-* [Vidéo de présentation du projet final](https://url_to_fill)
-* ...
+- Fichier de suivi : [Les issues github]
+
+- Documentation de l'API : [Lien vers Swagger ou autre documentation API]
+
+- Vidéo de présentation du projet final : [Lien vers la vidéo YouTube]
+
 
