@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Ben Lhaj Rayane | rayleiighh | [Lien US] | [Lien US] 
-El Mazani Mohamed Mokhtar | mm-elmazani | [Lien US] | [Lien US] 
+El Mazani Mohamed Mokhtar | mm-elmazani | US 1 -> https://github.com/users/rayleiighh/projects/5/views/1?pane=issue&itemId=100110151&issue=rayleiighh%7CDev-Web-2024%7C14 US 2 -> https://github.com/users/rayleiighh/projects/5/views/1?pane=issue&itemId=100110198&issue=rayleiighh%7CDev-Web-2024%7C15| [Lien US] 
 Aktamirov Khasan | dekubruu | [Lien US] | [Lien US] 
 Amory Hippolyte | mugino-poply | [Lien US] | [Lien US] 
 Zebiri Saad | SaadKzs | [Lien US] | [Lien US] 
