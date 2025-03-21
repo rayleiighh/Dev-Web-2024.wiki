@@ -45,7 +45,7 @@ Le projet PowerTrack vise à offrir une solution intelligente pour la gestion de
 ## 2.2. Description du besoin 
 Actuellement, les utilisateurs ne disposent pas d'un moyen simple pour surveiller leur consommation électrique en temps réel. La solution existante repose souvent sur des relevés manuels des compteurs ou des applications limitées à un seul appareil. Le projet vise à centraliser ces données et à permettre une gestion simplifiée et efficace
 
-_[claire et complète + comment il se débrouille actuellement]_
+
 
 ## 2.3. Solution imaginée avec le client 
 
@@ -73,7 +73,7 @@ TP-Link Tapo P300 : Suivi de la consommation sur des prises connectées mais lim
 
 PowerTrack se distingue par sa flexibilité, son interface ergonomique et son intégration avec un large éventail d’appareils
  
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+
 
 ## 2.7. Objectifs long terme de ce projet 
 Ajout de fonctionnalités avancées comme la prédiction de consommation grâce à l’IA.
