@@ -14,12 +14,12 @@
 Le backend suit une architecture MVC classique pour assurer modularité et maintenabilité. Il est codé en Node.js avec Express.js pour la gestion des routes, et utilise MongoDB via Mongoose pour la persistance des données. Voici l’arborescence principale :
 
 backend/
-├── config/                  # Connexion à MongoDB
-├── controllers/            # Logique métier
-├── middleware/             # Authentification JWT
-├── models/                 # Modèles Mongoose (Utilisateur, Appareil, etc.)
-├── routes/                 # Définition des routes de l’API REST
-└── server.js               # Point d’entrée du serveur Express
+* ├── config/                  # Connexion à MongoDB
+* ├── controllers/            # Logique métier
+* ├── middleware/             # Authentification JWT
+* ├── models/                 # Modèles Mongoose (Utilisateur, Appareil, etc.)
+* ├── routes/                 # Définition des routes de l’API REST
+* └── server.js               # Point d’entrée du serveur Express
 
 Voir les fichiers *.js dans models/ et controllers/ pour le détail de chaque entité​
 
@@ -66,25 +66,24 @@ Et côté utilisateur :
 * Utilisation de hooks, components, context API et axios pour la communication avec le backend.
 
 frontend/
-* components/        # Composants réutilisables
-
-*  screens/           # Pages de l’application (Dashboard, Appareils, etc.)
-
-* services/          # Gestion des appels API
-
-*  context/           # Authentification et state management
-
-* assets/            # Icônes, images, logos
-
-*  App.js             # Point d’entrée de l’application
-
-
-
-
-
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+* ├── components/        # Composants réutilisables
+* ├── screens/           # Pages de l’application (Dashboard, Appareils, etc.)
+* ├── services/          # Gestion des appels API
+* ├── context/           # Authentification et state management
+* ├── assets/            # Icônes, images, logos
+* └── App.js             # Point d’entrée de l’application
 
 ## 3.2 Apparence
+Quelques captures issues du figma [Template PowerTrack.pdf](https://github.com/user-attachments/files/19397348/Template.PowerTrack.pdf) : 
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+* Écran d’accueil : authentification fluide (login/signup)
+* Dashboard utilisateur : graphique de consommation + liste d’appareils
+* Notifications : historique et alertes en cas de surconsommation
+* Gestion appareils : activation, suppression, mode nuit
+
+Choix design :
+
+* Design épuré basé sur un thème bleu/blanc, pour refléter à la fois la clarté des données et l'aspect énergétique.
+* Navigation intuitive, avec des icônes claires et une typographie accessible.
+* Mode sombre prévu à terme, mais non prioritaire dans cette première version.
 
