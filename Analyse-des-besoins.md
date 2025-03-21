@@ -15,8 +15,9 @@
 
 # 1. Description du Client
 
- 
 ## 1.1 Présentation du client 
+L'application PowerTrack est développée pour répondre aux besoins des particuliers et des professionnels souhaitant optimiser leur consommation énergétique. Ce projet s'adresse aux foyers, entreprises et gestionnaires d'énergie cherchant une solution connectée pour surveiller et contrôler leur consommation électrique en temps réel.
+
 
 [notamment son domaine d'activité, son entreprise, etc... ]
 
@@ -39,31 +40,55 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 # 2. Description du Projet
 
 ## 2.1 Contexte
+Le projet PowerTrack vise à offrir une solution intelligente pour la gestion de la consommation énergétique en s'appuyant sur un appareil électronique connecté capable de mesurer la consommation en temps réel et de la transmettre à une application dédiée
 
 ## 2.2. Description du besoin 
+Actuellement, les utilisateurs ne disposent pas d'un moyen simple pour surveiller leur consommation électrique en temps réel. La solution existante repose souvent sur des relevés manuels des compteurs ou des applications limitées à un seul appareil. Le projet vise à centraliser ces données et à permettre une gestion simplifiée et efficace
 
 _[claire et complète + comment il se débrouille actuellement]_
 
 ## 2.3. Solution imaginée avec le client 
 
+
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+Fournir une vue centralisée et détaillée de la consommation électrique des appareils connectés.
+
+Permettre un contrôle à distance des équipements pour une meilleure gestion énergétique.
+
+Envoyer des alertes en cas de surconsommation pour éviter les gaspillages
 
 ## 2.5. Contraintes 
+Technologies : Première fois de l'utilisation de la stack MERN (MongoDB, Express, React, Node.js).
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+Documentation : Suivi rigoureux et documentation complète via Notion et GitHub.
+
+Planning : Livraison progressive 
 
 ## 2.6. Alternatives existantes
+Google Nest : Gestion domotique avancée mais orientée maisons connectées.
+
+TP-Link Tapo P300 : Suivi de la consommation sur des prises connectées mais limité à leur écosystème.
+
+PowerTrack se distingue par sa flexibilité, son interface ergonomique et son intégration avec un large éventail d’appareils
  
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
 ## 2.7. Objectifs long terme de ce projet 
+Ajout de fonctionnalités avancées comme la prédiction de consommation grâce à l’IA.
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+Déploiement sur des plateformes cloud pour une meilleure scalabilité.
+
+Maintenance continue et mise à jour de l'application selon les retours utilisateurs
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+L'interface utilisateur repose sur des principes d'ergonomie et de simplicité basés sur les heuristiques de Nielsen et la loi de Hick. Les éléments clés du design incluent :
+
+Palette de couleurs : Tons sobres et contrastés (bleu et blanc) pour un meilleur confort visuel.
+
+Typographie : Police moderne et lisible pour améliorer l’accessibilité.
+
+Navigation intuitive : Tableaux de bord dynamiques et interactifs.
 
