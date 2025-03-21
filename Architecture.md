@@ -7,33 +7,80 @@
 + Le groupe doit maintenir à jour cette partie au fur et à mesure de l'avancement du projet et des choix effectués, en prévenant le coach.
 + Le schéma DB, ainsi que les autres schémas utiles, seront placés ici (datés!) Et mis à jour au fur et à mesure des changements.
 ```
-
+# (PAGE A REVOIR)
 # 1. Backend
 
 ## 1.1 Organisation du code
+Le backend suit une architecture MVC classique pour assurer modularité et maintenabilité. Il est codé en Node.js avec Express.js pour la gestion des routes, et utilise MongoDB via Mongoose pour la persistance des données. Voici l’arborescence principale :
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+backend/
+├── config/                  # Connexion à MongoDB
+├── controllers/            # Logique métier
+├── middleware/             # Authentification JWT
+├── models/                 # Modèles Mongoose (Utilisateur, Appareil, etc.)
+├── routes/                 # Définition des routes de l’API REST
+└── server.js               # Point d’entrée du serveur Express
+
+Voir les fichiers *.js dans models/ et controllers/ pour le détail de chaque entité​
 
 ## 1.2 Diagramme de classes UML
+Diagramme UML disponible ici :
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+Résumé :
+
+Un Utilisateur possède plusieurs Appareils
+Chaque Appareil est lié à des Consommations
+Les Notifications sont déclenchées lorsqu’un seuil de consommation est dépassé
+Les relations sont modélisées par des ObjectId avec des références (ref) entre collections Mongoose
 
 
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
+* La base MongoDB contient 4 collections principales : utilisateurs, appareils, consommations, notifications.
+* Les relations sont gérées par Mongoose avec des références (populate) pour reconstruire les liaisons entre documents.
+* Chaque document est horodaté (createdAt, updatedAt) grâce à l’option timestamps: true.
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+Justification des choix : 
+* Structure NoSQL idéale pour des données en temps réel et des structures évolutives.
+* Relation souple entre utilisateurs et appareils.
+* Stockage efficace des mesures de consommation sans schéma rigide.
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
+Schéma global d'architecture : 
+![image](https://github.com/user-attachments/assets/5df49f01-cd20-4b02-8e6b-2eb6b45b60a1)
+
+Et côté utilisateur :
+
+![image](https://github.com/user-attachments/assets/307adca5-c270-433d-a350-73c74e0234b7)
+
 
 ## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
+
+* Utilisation de JWT pour sécuriser les accès aux endpoints.
 
 # 3. Frontend
 
 ## 3.1 Organisation du code
+* Le frontend est développé en React.js pour la version web et React Native pour l'application mobile.
+* Utilisation de hooks, components, context API et axios pour la communication avec le backend.
+
+frontend/
+* components/        # Composants réutilisables
+
+*  screens/           # Pages de l’application (Dashboard, Appareils, etc.)
+
+* services/          # Gestion des appels API
+
+*  context/           # Authentification et state management
+
+* assets/            # Icônes, images, logos
+
+*  App.js             # Point d’entrée de l’application
+
+
+
+
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
