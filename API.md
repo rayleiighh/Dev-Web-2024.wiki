@@ -30,3 +30,16 @@ La documentation complète de l’API n’est pas encore finalisée, mais elle e
 Chaque route a été pensée pour correspondre à une ressource claire, comme les notifications ou les utilisateurs, mais aucune description formelle n’a encore été rédigée. Les paramètres attendus, les exemples de requêtes, ainsi que les réponses JSON sont pour l’instant uniquement visibles dans les fichiers du backend. Une fois la documentation mise en place, elle inclura pour chaque ressource les méthodes disponibles, les paramètres attendus, des exemples concrets de requêtes, ainsi que les réponses attendues.
 
 ## 3. Outils utilisés pour développer et tester l'API 
+
+Le développement et les tests de l’API ont été réalisés avec Postman, ce qui a permis de tester facilement les différents endpoints tout au long de l’avancement du projet. L’équipe a également mis en place quelques tests automatisés, bien que la technologie utilisée pour ces tests n’ait pas encore été précisée.
+
+Voici un exemple de requête fonctionnelle en production :
+```bash
+POST https://dev-web-2024.onrender.com/api/notifications/generer-infos
+Content-Type: application/json
+
+{
+  "identifiantUnique": "RASP_3",
+  "value": 60
+}
+```
