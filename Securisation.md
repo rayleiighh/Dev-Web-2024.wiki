@@ -19,56 +19,98 @@ ASPECTS LEGAUX
 + Le wiki présente ce qui a été mis en place, ou aurait dû être mis en place, pour respecter le prescrit légal (traitement des données, backup, …)
 
 ```
+# **`(DIAGRAMME A FAIRE ENCORE)`** point 1.5
 # 1. Analyse de la sécurité
 
 ## 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+Trois éléments essentiels doivent être protégés :
+
+* Le `code source`, pour éviter des modifications malveillantes ou du vol de propriété intellectuelle.
+* La base de données` MongoDB`, qui contient des informations sensibles liées aux utilisateurs, aux appareils et à leur consommation électrique.
+* Le `serveur`, qui héberge l’API et qui doit rester disponible, intègre et non compromis.
+
+Ces éléments doivent être protégés selon les principes de sécurité : `confidentialité, intégrité, disponibilité` (**CIA**).
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+Pour chacun de ces biens, les risques identifiés sont les suivants :
 
-Classez ces menaces en fonction du risque.]
+* **`Base de données`** : accès **non autorisé** (risque moyen, impact élevé), injection de données malveillantes (risque faible, **impact élevé**).
+* **`Serveur backend`** : attaque par **DDoS** (risque faible, impact élevé), faille via une dépendance obsolète (risque moyen).
+* **`Code source`** : fuite accidentelle via **GitHub** (risque moyen), attaque via dépendance non vérifiée (risque faible).  
 
 ## 1.3 Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+* Accès à la base **MongoDB Atlas** protégé par authentification forte (utilisateur + mot de passe) et filtrage IP.
+* Utilisation de **Mongoose** pour éviter les injections de type NoSQL.
+* Le serveur est hébergé via `Render`, sans autres ports exposés que ceux nécessaires. Les variables d’environnement sont stockées de manière sécurisée.
+* Les mots de passe sont `hashés` côté backend (via `bcrypt`).
+* L’API est protégée par un système de middleware d’authentification (**verifAuthUtilisateur**).
+* Toutes les requêtes passent par HTTPS.
+* Les dépendances sont régulièrement mises à jour pour réduire les risques liés aux failles connues.
 
 ## 1.4 Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+Actuellement, la surveillance de l’application passe par des retours manuels et l’observation du comportement en production. Les erreurs sont consultées via les consoles de Vercel et Render, et les comportements suspects peuvent être surveillés dans les logs serveur.
+
+En situation réelle, une personne ou une équipe technique serait désignée pour assurer une surveillance continue, effectuer des analyses régulières des logs, et répondre rapidement à toute alerte.
 
 ## 1.5 Diagramme de flux de données
-
+**`(DIAGRAMME A FAIRE ENCORE)`**
+* Raspberry Pi → API (via HTTPS)
+* API → MongoDB Atlas
+* Frontend → API (authentification, requêtes de données)
 
 # 2. Sécurisation
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+Les actions concrètes mises en place pour sécuriser le projet sont les suivantes :
+
+* Utilisation de `HTTPS` sur tous les échanges réseau.
+* API et base de données uniquement accessibles par les services autorisés.
+* `Mots de passe` **hashés** avant stockage.
+* **Authentification** obligatoire pour accéder aux routes protégées.
+* Environnement de production **séparé** de l’environnement de développement.
+* Pas de ports ouverts inutilement sur `Render`.
+* Bibliothèques **maintenues à jour** (vérification régulière via npm audit).
+* Stockage sécurisé des variables sensibles via les interfaces de **`Render`** et **`Vercel`**.
 
 # 3. Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Nous avons utilisé les outils intégrés à Render et Vercel pour vérifier que les builds sont sains et que l’environnement de production est stable. Les éventuelles erreurs de déploiement ou incohérences sont détectées automatiquement lors du push dans la branche `main`.
+
+Bien qu’aucun pentest externe n’ait été réalisé par un autre groupe, nous avons nous-mêmes cherché à exploiter certains comportements erronés ou à tester des injections côté API, sans succès. Aucun comportement critique n’a été identifié.
 
 # 4. Cadre légal
 
 ## 4.1 Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+En tant qu’application traitant des données personnelles (liées aux utilisateurs) et des habitudes de consommation, notre projet est soumis aux principes du `RGPD` (Règlement Général sur la Protection des Données).
+
+Cela implique notamment :
+
+* Une gestion **responsable** des données utilisateurs.
+* Le **droit** à l’information, à la suppression et à la portabilité des données.
+* Le principe de **minimisation** des données collectées.
 
 ## 4.2 Mise en oeuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+Dans le cadre du projet :
+
+* Aucune donnée sensible inutile **n’est collectée **(pas d’adresse, ni de données de paiement, etc.).
+* Les données utilisateur sont stockées de manière **sécurisée**.
+* L’utilisateur a la **possibilité** de supprimer son compte, ce qui entraîne l’effacement associé des données.
+* Les accès à la base Mongo sont **filtrés et protégés**.
 
 # 5. Bilan et Limites
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+La sécurisation mise en place est suffisante pour un projet académique et offre déjà un bon niveau de protection. Néanmoins, certaines améliorations seraient nécessaires dans un contexte de production réel :
+
+* Ajout de logs et d’outils de monitoring plus poussés (comme `LogRocket` ou `Sentry`).
+* **Implémentation** de rate limiting pour éviter les attaques par brute-force.
+* Création d’un système de **journalisation** des accès.
+* Mise en place d’une politique de **backup automatique** pour MongoDB.
+* Une **documentation de sécurité** plus complète (politique de mot de passe, audit régulier…).
 
 
 
