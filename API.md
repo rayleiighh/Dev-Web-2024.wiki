@@ -15,7 +15,18 @@
 ```
 ## 1. Choix de conception pour l'API
 
+L’API a été développée en Express.js, dans le cadre d’un projet MERN. Même si nous n’avons pas utilisé de routeurs séparés de manière formelle, plusieurs points d’entrée ont été définis selon les fonctionnalités nécessaires, notamment pour les notifications, l’authentification ou encore la gestion de la consommation par exemple :
+
+* `/api/notifications`
+* `/api/auth`
+* `/api/consommation`
+
+Nous avons choisi d’utiliser le format kebab-case pour nommer nos endpoints afin de garantir une certaine cohérence. L’API respecte les principes REST : les méthodes HTTP sont utilisées selon leur usage prévu, avec GET pour les consultations, POST pour l’ajout de données, PUT pour les mises à jour, et DELETE pour les suppressions éventuelles. L’API fonctionne aussi bien en local qu’en production grâce à un déploiement sur Render.
+
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
+
+La documentation complète de l’API n’est pas encore finalisée, mais elle est prévue dans un futur README. Actuellement, toutes les informations relatives aux endpoints se trouvent directement dans le code.
+
+Chaque route a été pensée pour correspondre à une ressource claire, comme les notifications ou les utilisateurs, mais aucune description formelle n’a encore été rédigée. Les paramètres attendus, les exemples de requêtes, ainsi que les réponses JSON sont pour l’instant uniquement visibles dans les fichiers du backend. Une fois la documentation mise en place, elle inclura pour chaque ressource les méthodes disponibles, les paramètres attendus, des exemples concrets de requêtes, ainsi que les réponses attendues.
 
 ## 3. Outils utilisés pour développer et tester l'API 
