@@ -52,9 +52,9 @@ URL du site web : [Accès au site du projet](https://dev-web-2024.vercel.app/das
 
 ## Liens vers les outils
 
-- Fichier de suivi : [Les issues github]
+- Fichier de suivi : https://github.com/users/rayleiighh/projects/5
 
-- Documentation de l'API : [Lien vers Swagger ou autre documentation API]
+- Documentation de l'API : 
 
 - Vidéo de présentation du projet final : https://youtu.be/3IYCpe-y8Ic
 
