@@ -57,9 +57,10 @@ En situation réelle, une personne ou une équipe technique serait désignée po
 
 ## 1.5 Diagramme de flux de données
 ![image](https://github.com/user-attachments/assets/4c861103-31cc-4b0c-a795-e00cf2d2739f)
-* Raspberry Pi → API (via HTTPS)
-* API → MongoDB Atlas
-* Frontend → API (authentification, requêtes de données)
+
+* Les flux sont sécurisés via HTTPS
+* La communication entre le frontend, le backend, et la base est structurée autour d’un schéma RESTful
+* Le Raspberry est un acteur autonome qui poste des données à intervalle régulier
 
 # 2. Sécurisation
 
