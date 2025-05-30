@@ -175,12 +175,14 @@ Permettre à l’utilisateur connecté de consulter et **modifier ses informatio
 
 ```jsx
 <Route path="/profil" element={user ? <Profil /> : <Navigate to="/login" />} />
-
+```
 
 
 ![image](https://github.com/user-attachments/assets/a81c915a-0442-4b38-bbb1-aef266be53b0)
 
 ![image](https://github.com/user-attachments/assets/af036096-c76a-42bf-92c2-a9b4c83d00af)
+
+![image](https://github.com/user-attachments/assets/111f41fc-077b-4c93-8855-815ecab72490)
 
 
 
