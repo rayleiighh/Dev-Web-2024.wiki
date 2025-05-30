@@ -32,7 +32,7 @@ Le backlog et les User Stories détaillées sont maintenus ici :  https://github
 **En tant qu'utilisateur**, je veux **voir en temps réel la consommation électrique de mes appareils** depuis le tableau de bord, **afin d’identifier les pics d'utilisation et optimiser ma consommation**.
 
 
-#### 📍 Scénario utilisateur (début → fin)
+#### Scénario utilisateur (début → fin)
 
 1. L'utilisateur se **connecte** (ou crée un compte, puis se connecte).
 2. Il arrive sur le **Dashboard** de l’application.
