@@ -19,7 +19,6 @@ ASPECTS LEGAUX
 + Le wiki présente ce qui a été mis en place, ou aurait dû être mis en place, pour respecter le prescrit légal (traitement des données, backup, …)
 
 ```
-# **`(DIAGRAMME A FAIRE ENCORE)`** point 1.5
 # 1. Analyse de la sécurité
 
 ## 1.1 Biens à protéger
