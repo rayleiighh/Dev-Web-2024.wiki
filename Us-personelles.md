@@ -197,13 +197,6 @@ En tant qu’utilisateur connecté, je souhaite accéder à une page dédiée po
 
 ---
 
-### Sécurité
-
-- Accès protégé à la page `/profil` via route sécurisée :
-
-```jsx
-<Route path="/profil" element={user ? <Profil /> : <Navigate to="/login" />} />
-```
 
 ## Zebiri Saad 
 ## US – Authentification, réinitialisation et assistance utilisateur 
