@@ -7,7 +7,7 @@
 + Le groupe doit maintenir à jour cette partie au fur et à mesure de l'avancement du projet et des choix effectués, en prévenant le coach.
 + Le schéma DB, ainsi que les autres schémas utiles, seront placés ici (datés!) Et mis à jour au fur et à mesure des changements.
 ```
-# (PAGE A REVOIR)
+
 # 1. Backend
 
 ## 1.1 Organisation du code
