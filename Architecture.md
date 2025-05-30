@@ -26,6 +26,8 @@ Voir les fichiers *.js dans models/ et controllers/ pour le détail de chaque en
 ## 1.2 Diagramme de classes UML
 Diagramme UML disponible ici :
 
+![diagramme](https://github.com/user-attachments/assets/3c740809-b993-4e06-9dad-2a4840ab7f04)
+
 Résumé :
 
 Un Utilisateur possède plusieurs Appareils
@@ -46,7 +48,7 @@ Justification des choix :
 * Relation souple entre utilisateurs et appareils.
 * Stockage efficace des mesures de consommation sans schéma rigide.
 
-## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
+## 2.2 Résumé du fonctionnement général de l'application 
 Schéma global d'architecture : 
 ![image](https://github.com/user-attachments/assets/5df49f01-cd20-4b02-8e6b-2eb6b45b60a1)
 
@@ -55,7 +57,6 @@ Et côté utilisateur :
 ![image](https://github.com/user-attachments/assets/307adca5-c270-433d-a350-73c74e0234b7)
 
 
-## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
 
 * Utilisation de JWT pour sécuriser les accès aux endpoints.
 
@@ -67,7 +68,7 @@ Et côté utilisateur :
 
 frontend/
 * ├── components/        # Composants réutilisables
-* ├── screens/           # Pages de l’application (Dashboard, Appareils, etc.)
+* ├── source/pages/           # Pages de l’application (Dashboard, Appareils, etc.)
 * ├── services/          # Gestion des appels API
 * ├── context/           # Authentification et state management
 * ├── assets/            # Icônes, images, logos
