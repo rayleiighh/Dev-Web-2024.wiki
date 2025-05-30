@@ -176,9 +176,70 @@ Permettre à l’utilisateur connecté de consulter et **modifier ses informatio
 ```jsx
 <Route path="/profil" element={user ? <Profil /> : <Navigate to="/login" />} />
 ```
+## US-003 – Authentification, réinitialisation et assistance utilisateur
 
+### Formulation de l'US
+
+> En tant qu’utilisateur, je souhaite pouvoir me connecter, réinitialiser mon mot de passe en cas d’oubli, et contacter le support, afin d’accéder à mon compte et de résoudre mes problèmes rapidement.
+
+---
+
+### Scénario utilisateur (début → fin)
+
+1. L’utilisateur arrive sur la page **Connexion**.
+2. Il saisit son email et son mot de passe.
+3. Il clique sur **Se connecter** :
+   - Si les identifiants sont corrects, il est redirigé vers le dashboard.
+   - Sinon, un message d’erreur s’affiche.
+
+4. En cas d’oubli, il clique sur **Mot de passe oublié ?**
+5. Il est redirigé vers une page pour saisir son adresse email.
+6. Un email de réinitialisation avec lien sécurisé est envoyé.
+7. En cliquant sur ce lien, il accède à la page **Réinitialiser le mot de passe**.
+8. Il entre et confirme son nouveau mot de passe, et est redirigé vers la page de connexion.
+
+9. L’utilisateur peut aussi cliquer sur **Besoin d’aide ?**
+10. Il accède à une page **Contact**, saisit son message, et le soumet.
+11. Une confirmation d’envoi s’affiche à l’écran.
+
+---
+
+### Maquettes associées
+
+#### Page de connexion
 
 ![image](https://github.com/user-attachments/assets/a81c915a-0442-4b38-bbb1-aef266be53b0)
+
+#### Page de réinitialisation
+![Réinitialisation](https://github.com/user-attachments/assets/32fc1adc-e3af-4145-8591-6a9f084151fe.png)
+
+#### Page contact
+![Contact](https://github.com/user-attachments/assets/faadc3bc-bffc-4532-b8d4-6d3a9c1dced5.png)
+
+---
+
+### Critères d’acceptation (checklist)
+
+- [x] L’utilisateur peut saisir ses identifiants et se connecter.
+- [x] Un message d’erreur apparaît si les identifiants sont incorrects.
+- [x] Le lien "Mot de passe oublié ?" fonctionne et envoie un email.
+- [x] Le lien reçu par email mène vers une page de réinitialisation.
+- [x] Le nouveau mot de passe doit être confirmé.
+- [x] Un bouton permet d’afficher/masquer les mots de passe.
+- [x] L’utilisateur peut accéder à une page de contact en cas de besoin.
+- [x] Une confirmation d’envoi de message est affichée après soumission.
+- [x] Les boutons incluent un état de chargement (spinner).
+- [x] Les pages sont sécurisées (accessible uniquement aux non-connectés sauf contact).
+
+---
+
+### 🔗 Liens avec d’autres US
+
+- **US – Gestion de profil (changement email, mot de passe depuis profil)**
+- Cette US peut être implémentée indépendamment et en parallèle.
+
+
+
 ![Capture d'écran 2025-05-30 233355](https://github.com/user-attachments/assets/5fdc5cc2-4712-40b9-816c-40a1f88908c6)
 
 ![Capture d'écran 2025-05-30 233409](https://github.com/user-attachments/assets/83959229-92fa-456b-abec-d969b01e9cc6)
