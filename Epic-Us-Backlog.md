@@ -80,6 +80,9 @@ La capture d'écran ci-dessous illustre la version implémentée de cette US dan
 ### Objectif de la fonctionnalité
 Permettre à l’utilisateur connecté de consulter et **modifier ses informations personnelles** (nom, email, mot de passe, photo de profil) de manière sécurisée et fluide, depuis une page dédiée (`/profil`).
 
+![image](https://github.com/user-attachments/assets/db4a9a36-6e6f-4696-b531-87d5a7e1c5ba)
+
+
 ---
 
 ### Fonctionnalités couvertes
