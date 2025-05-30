@@ -40,12 +40,12 @@ INDIVIDUEL
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-pas réalisé.
+Pas réalisé due à un manque de temps.
 
 
 ## 2.3 Tests end-to-end : Bilan 
 
-pas réalisé.
+Pas réalisé.
 
 # 3. Rapport de test et interprétation
 
