@@ -96,21 +96,51 @@ Pas réalisé.
 
 # 3. Rapport de test et interprétation
 
+## 3.1 Bilan global
+- **Suites exécutées** : 11  
+- **Tests total**   : 73  
+  -  Passés : 60  
+  -  Échoués : 13  
+- **Durée moyenne** : ~5 s par exécution complète  
+- **Exit code** : Le process Jest renvoie un code d’erreur (tests en échec et couverture en-dessous des seuils).
+
+## 3.2 Analyse de la couverture
+- **Global**  
+  - Statements : 60.66 % (objectif 80 %)  
+  - Branches   : 58.41 % (objectif 80 %)  
+  - Functions  : 51.92 % (objectif 80 %)  
+  - Lines      : 61.04 % (objectif 80 %)  
+
+- **Points forts**  
+  - **middleware** et **jobs** : couverture à 100 % et ~97 % respectivement.  
+  - **services** et **config/db** : tests complets sur la configuration et l’envoi de notifications.
+
+- **Points à améliorer**  
+  - **controllers** : couverture moyenne autour de 50–75 %, avec de nombreuses branches non-testées (flux d’erreur, cas limites).  
+  - **models** et **utilisateurController** : méthodes non-testées (hooks, validations, méthodes statiques).
+
+## 3.3 Interprétation des échecs
+- **Tests unitaires échoués**  
+  - Assertions de console (icônes emoji manquants ou espaces)  
+  - Mocks de hashing (`motDePasse`) retournant la valeur brute plutôt que le hash simulé  
+  - Gestion des erreurs dans `notificationController` (préfixe de message non-exact)
+
+- **Conséquence**  
+  - Les tests ne reflètent pas précisément les messages de log / d’erreur produits en production.  
+  - Les flows de validation d’utilisateurs et d’appareils ne sont pas entièrement couverts.
+
+## 3.4 Recommandations et prochaines étapes
+1. **Standardiser les messages de log**  
+   - Harmoniser les préfixes pour correspondre aux tests.
+2. **Augmenter la couverture des controllers**  
+   - Ajouter des tests pour tous les `catch` (scénarios d’erreur DB, validations).  
+   - Couvrir les méthodes utilitaires et hooks de `utilisateurModel`.
+3. **Refiner les mocks**  
+   - Utiliser des spies plus précis sur `bcrypt.hash` / `jwt.verify`.  
+   - Simuler `result.modifiedCount` dans les méthodes qui modifient plusieurs documents.
+4. **Atteindre les seuils de CI**  
+   - Cibler d’abord les fichiers controllers pour passer les 80 % global.  
+   - Revoir les tests de routes si besoin (test d’intégration légère avec Supertest).
 
 
-# 4. Tests individuels (a priori pour US personnelles)
-
-## 4.1 Etudiant 1
-
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
-
-_[Lien vers le code de test produit par l'étudiant]_
-
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
-
-## 4.2 Etudiant 2
-
-## 4.3 Etudiant 3
-
-## 4.4 Etudiant 4
 
