@@ -23,7 +23,7 @@ Nous avons travaillé en nous répartissant les tâches par User Stories (US), e
 # 3. User Stories
 Le backlog et les User Stories détaillées sont maintenus ici :  https://github.com/users/rayleiighh/projects/5
 
-## Mohamed Mokhtar El Mazani
+### Mohamed Mokhtar El Mazani
 
 
 
