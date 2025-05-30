@@ -57,7 +57,7 @@ Actuellement, la surveillance de l’application passe par des retours manuels e
 En situation réelle, une personne ou une équipe technique serait désignée pour assurer une surveillance continue, effectuer des analyses régulières des logs, et répondre rapidement à toute alerte.
 
 ## 1.5 Diagramme de flux de données
-**`(DIAGRAMME A FAIRE ENCORE)`**
+![image](https://github.com/user-attachments/assets/4c861103-31cc-4b0c-a795-e00cf2d2739f)
 * Raspberry Pi → API (via HTTPS)
 * API → MongoDB Atlas
 * Frontend → API (authentification, requêtes de données)
