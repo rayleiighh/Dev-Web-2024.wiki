@@ -27,16 +27,63 @@ INDIVIDUEL
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+**Outil de test**  
+- Framework : Jest  
+- Configuration Jest : `jest.config.test.js`  
+
+**Nombre de tests**  
+- Suites : 11  
+- Tests : 73 (60 réussis / 13 en échec)  
+
+**Couverture de code (`npm run coverage`)**  
+- **Global**  
+  - Statements : 60.66 % (384 / 633)  
+  - Branches   : 58.41 % (125 / 214)  
+  - Functions  : 51.92 % (27 / 52)  
+  - Lines      : 61.04 % (373 / 611)  
+
+- **Par dossier**  
+
+  | Dossier        | Statements | Branches | Functions | Lines   |
+  | -------------- | :--------: | :------: | :-------: | :-----: |
+  | **controllers**| 51 %       | 53 %     | 41 %      | 52 %    |
+  | **jobs**       | 96.77 %    | 100 %    | 100 %     | 96.42 % |
+  | **middleware** | 100 %      | 100 %    | 100 %     | 100 %   |
+  | **models**     | 77.27 %    | 0 %      | 0 %       | 80.95 % |
+  | **services**   | 100 %      | 100 %    | 100 %     | 100 %   |
+
+
+
+### Méthodologie de conception des tests
+
+1. **Couverture des flux nominaux**  
+   - Scénarios de réussite (ex. : création d’un appareil, enregistrement de consommation).
+2. **Gestion des erreurs et flux alternatifs**  
+   - Validation des payloads manquants ou malformés.  
+   - Simulations d’erreurs BD via `mockRejectedValue`.  
+   - JWT absent, invalide ou expiré.
+3. **Choix des valeurs d’input**  
+   - Classes d’équivalence : header `Authorization` présent vs absent, token `"Bearer …"` vs token nu.  
+   - Valeurs frontières : timestamp en début/fin de journée, tableaux vides vs non‐vides.
+4. **Tableaux input/output**  
+
+   | Cas de test                                        | Input                                   | Output attendu                                           |
+   | -------------------------------------------------- | --------------------------------------- | -------------------------------------------------------- |
+   | JWT manquant (authDevice)                          | pas de header `Authorization`           | `401` + `{ message: "Token manquant" }`                  |
+   | JWT invalide (authDevice)                          | `Authorization: "Bearer invalidtoken"`  | `403` + `{ message: "Token device invalide ou expiré" }` |
+   | Création conso – OK                                | `{ identifiantUnique, value }` valides  | `201` + conso persistée + WebSocket émis                 |
+   | Création conso – multiprise introuvable            | `{ identifiantUnique: "wrong" }`        | `404` + `{ message: "Multiprise introuvable." }`         |
+   | Batch mesures vide (createBatchConsommation)       | `{ measurements: [] }`                  | `400` + `{ message: "Liste des mesures requise." }`      |
+   | Récupération dernière conso > 45 s (getLast)        | consommation ancienne                   | `{ active: false, message: "Multiprise éteinte" }`       |
+
+
+
+### Liens vers les tests
+
+- Dépôt des tests :  
+  `https://github.com/rayleiighh/Dev-Web-2024/tree/main/backend/tests`
+
+
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
