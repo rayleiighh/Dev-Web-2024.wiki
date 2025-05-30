@@ -45,7 +45,7 @@ INDIVIDUEL
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+pas réalisé
 
 # 3. Rapport de test et interprétation
 
