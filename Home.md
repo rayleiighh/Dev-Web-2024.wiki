@@ -47,7 +47,7 @@ Communication :
 
 ## Site du projet
 
-URL du site web : [Accès au site du projet](https://url_to_fill)
+URL du site web : [Accès au site du projet](https://dev-web-2024.vercel.app/dashboard)
 
 
 ## Liens vers les outils
