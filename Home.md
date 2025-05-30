@@ -56,6 +56,6 @@ URL du site web : [Accès au site du projet](https://dev-web-2024.vercel.app/das
 
 - Documentation de l'API : [Lien vers Swagger ou autre documentation API]
 
-- Vidéo de présentation du projet final : [Lien vers la vidéo YouTube]
+- Vidéo de présentation du projet final : [[Lien vers la vidéo YouTube](https://youtu.be/3IYCpe-y8Ic)]
 
 
