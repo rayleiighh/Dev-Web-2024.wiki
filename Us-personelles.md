@@ -172,9 +172,12 @@ En tant qu’utilisateur, je souhaite pouvoir me connecter, réinitialiser mon m
 
 #### Page de réinitialisation
 
-![Capture d'écran 2025-05-30 233409](https://github.com/user-attachments/assets/83959229-92fa-456b-abec-d969b01e9cc6)
-![image](https://github.com/user-attachments/assets/111f41fc-077b-4c93-8855-815ecab72490)
+##### Page d'envoie du mail de réinitialisation grâce au mail
 
+![Capture d'écran 2025-05-30 233409](https://github.com/user-attachments/assets/83959229-92fa-456b-abec-d969b01e9cc6)
+
+##### Page de réinitialisation
+![image](https://github.com/user-attachments/assets/111f41fc-077b-4c93-8855-815ecab72490)
 
 
 
