@@ -1,5 +1,5 @@
 # 0. Lien de la vidéo de présentation du projet 
-_[La vidéo doit être déposée dans votre canal d'équipe Teams]_
+Vidéo déposé sur le canal teams et sur [Youtube](https://youtu.be/3IYCpe-y8Ic)
 
 # 1. Bilan de la web app réalisée
 
