@@ -178,6 +178,9 @@ Permettre à l’utilisateur connecté de consulter et **modifier ses informatio
 
 
 
+![image](https://github.com/user-attachments/assets/a81c915a-0442-4b38-bbb1-aef266be53b0)
+
+![image](https://github.com/user-attachments/assets/af036096-c76a-42bf-92c2-a9b4c83d00af)
 
 
 
