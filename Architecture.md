@@ -67,12 +67,14 @@ Et côté utilisateur :
 * Utilisation de hooks, components, context API et axios pour la communication avec le backend.
 
 frontend/
-* ├── components/        # Composants réutilisables
-* ├── source/pages/           # Pages de l’application (Dashboard, Appareils, etc.)
-* ├── services/          # Gestion des appels API
-* ├── context/           # Authentification et state management
-* ├── assets/            # Icônes, images, logos
-* └── App.js             # Point d’entrée de l’application
+├── assets/               # Fichiers statiques : icônes, images, logos
+├── components/           # Composants réutilisables (boutons, cartes, icônes personnalisées)
+├── context/              # Gestion du contexte global (ex. : utilisateur connecté)
+├── middleware/           # Middleware de protection des routes (authentification)
+├── pages/                # Pages principales de l’application (Dashboard, Login, Paramètres, Profil, etc.)
+├── services/             # Fonctions pour les appels API via axios
+├── App.js                # Point d’entrée principal (déclaration des routes)
+└── index.js              # Fichier racine qui monte l’application React
 
 ## 3.2 Apparence
 Quelques captures issues du figma [Template PowerTrack.pdf](https://github.com/user-attachments/files/19397348/Template.PowerTrack.pdf) : 
