@@ -135,6 +135,51 @@ En tant qu’utilisateur, je souhaite pouvoir personnaliser les paramètres de m
 - **Peut être suivie par :**  
   - US-011 – Personnalisation avancée (profils, planification horaire, etc.)
 
+## User Story : Gestion du profil utilisateur (Zebiri Saad)
+
+### Objectif de la fonctionnalité
+Permettre à l’utilisateur connecté de consulter et **modifier ses informations personnelles** (nom, email, mot de passe, photo de profil) de manière sécurisée et fluide, depuis une page dédiée (`/profil`).
+
+![image](https://github.com/user-attachments/assets/db4a9a36-6e6f-4696-b531-87d5a7e1c5ba)
+
+
+---
+
+### Fonctionnalités couvertes
+
+- Affichage des informations actuelles de l’utilisateur (nom, prénom, email, photo de profil).
+- Upload et enregistrement d’une nouvelle photo de profil (format image).
+- Modification du nom et de l’email.
+- Changement sécurisé du mot de passe :
+  - Saisie de l’ancien mot de passe (obligatoire).
+  - Confirmation du nouveau mot de passe.
+  - Mot de passe visible/masqué via un toggle.
+- Envoi automatique de **mails de confirmation** en cas de modification sensible (mot de passe, email, etc.).
+
+---
+
+### Technologies utilisées
+
+| Côté frontend (React)                   | Côté backend (Node.js + Express)             |
+|----------------------------------------|----------------------------------------------|
+| `Profil.js` – composant principal      | `utilisateurController.js` – méthode `mettreAJourProfil()` |
+| `useState`, `useEffect`, `axios`       | `bcrypt` pour la vérification du mot de passe |
+| Composant `input[type="file"]`         | `nodemailer` pour l’envoi d’e-mails          |
+| Toggle personnalisé pour afficher mdp  | JWT pour identifier l’utilisateur (`req.userId`) |
+
+---
+
+### Sécurité
+
+- L’accès à la page `/profil` est **protégé par une route sécurisée** :
+
+```jsx
+<Route path="/profil" element={user ? <Profil /> : <Navigate to="/login" />} />
+
+
+
+
+
 
 
 
