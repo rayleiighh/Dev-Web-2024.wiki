@@ -54,7 +54,7 @@ URL du site web : [Accès au site du projet](https://dev-web-2024.vercel.app/das
 
 - Fichier de suivi : https://github.com/users/rayleiighh/projects/5
 
-- Documentation de l'API : 
+- Documentation de l'API : https://github.com/rayleiighh/Dev-Web-2024/wiki/API
 
 - Vidéo de présentation du projet final : https://youtu.be/3IYCpe-y8Ic
 
