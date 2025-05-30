@@ -11,7 +11,7 @@ Nous avons atteint tous les objectifs : toutes les User Stories prévues ont ét
 
 ### Bugs résiduels & dette technique
 
-Après de longues sessions de tests unitaires, d’intégration et de tests manuels en équipe, nous n’avons pas identifié de « bugs » bloquants ni de régressions critiques en production. La couverture de tests actuelle est de 60 – 70 % sur certaines branches de logique métier, notamment dans les controllers. Il conviendrait de consolider la validation et la sanitation dans les schémas Mongoose via des hooks et des messages d’erreur standardisés. De plus, la gestion des logs gagnerait à être unifiée, en adoptant un préfixe cohérent pour les erreurs (plutôt que de d'utiliser un format :  `Erreur …`) et en centralisant les logs via une solution comme Winston.
+Après de longues sessions de tests unitaires, d’intégration et de tests manuels en équipe, nous n’avons pas identifié de « bugs » bloquants ni de régressions critiques en production. La couverture de tests actuelle est de 60 – 70 % sur certaines branches de logique métier, notamment dans les controllers. Il conviendrait de consolider la validation et la sanitation dans les schémas Mongoose via des hooks et des messages d’erreur standardisés. De plus, la gestion des logs gagnerait à être unifiée, en adoptant un préfixe cohérent pour les erreurs (plutôt que d'utiliser un format :  `Erreur …`) et en centralisant les logs via une solution comme Winston.
 
 
 
