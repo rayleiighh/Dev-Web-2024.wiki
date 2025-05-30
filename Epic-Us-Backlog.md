@@ -6,9 +6,8 @@
 + Les EPICS s'accompagnent de maquettes pour comprendre l'application visée.
 + Le groupe a défini où il rédigera son Backlog, soit la liste des user stories. Si c'est dans un outil en dehors du wiki, il donne le lien.
 ```
-# (REVOIR CETTE PAGE)
 # 1. Liste des utilisateurs
-* Administrateur : Peut accéder à toutes les données, modifier les appareils, gérer les utilisateurs secondaires, et consulter les alertes globales. Peut également supprimer des appareils ou des comptes utilisateurs.
+* Administrateur : Peut accéder à toutes les données, modifier les appareils, et consulter les alertes globales. Peut également supprimer des appareils ou des comptes utilisateurs.
 
 * Client connecté (utilisateur principal) : Peut ajouter/supprimer des appareils, consulter la consommation en temps réel, planifier le mode nuit, recevoir des alertes, partager les accès à ses appareils.
 
@@ -57,15 +56,15 @@ La capture d'écran ci-dessous illustre la version implémentée de cette US dan
 
 #### Critères d’acceptation (checklist)
 
-- [ ] La **section “Utilisation de l’énergie”** est visible sur le dashboard dès la connexion.
-- [ ] L’heure de la dernière mesure est affichée dynamiquement (ex : `17:29:48`).
-- [ ] La consommation en énergie (kWh) et le courant (A) sont affichés avec **3 à 4 décimales**.
-- [ ] Les valeurs sont **rafraîchies toutes les 10 secondes automatiquement**.
-- [ ] Un bouton “Historique” permet d’accéder à la page dédiée aux données anciennes.
-- [ ] L’interface comprend aussi :
-  - [ ] Une section utilisateur avec **photo de profil**, bouton **paramètres** ⚙️ et **notifications** 🔔.
-  - [ ] Une section “Appareils favoris” (liste avec icônes circulaires).
-  - [ ] Une section “Contact” pour accéder au support technique.
+-  La **section “Utilisation de l’énergie”** est visible sur le dashboard dès la connexion.
+-  L’heure de la dernière mesure est affichée dynamiquement (ex : `17:29:48`).
+-  La consommation en énergie (kWh) et le courant (A) sont affichés avec **3 à 4 décimales**.
+-  Les valeurs sont **rafraîchies toutes les 10 secondes automatiquement**.
+-  Un bouton “Historique” permet d’accéder à la page dédiée aux données anciennes.
+-  L’interface comprend aussi :
+      -  Une section utilisateur avec **photo de profil**, bouton **paramètres** ⚙️ et **notifications** 🔔.
+      -  Une section “Appareils favoris” (liste avec icônes circulaires).
+      -  Une section “Contact” pour accéder au support technique.
 
 
 #### Lien avec autres User Stories
@@ -74,5 +73,5 @@ La capture d'écran ci-dessous illustre la version implémentée de cette US dan
 - Elle peut être suivie par :
   - **US-002** (affichage historique des consommations)
   - **US-007** (alerte en cas de dépassement de seuil)
-
+  - **US-005**  (Activation/Désactivation des appareils)
 
