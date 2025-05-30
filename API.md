@@ -15,13 +15,9 @@
 ```
 ## 1. Choix de conception pour l'API
 
-L’API a été développée en Express.js, dans le cadre d’un projet MERN. Même si nous n’avons pas utilisé de routeurs séparés de manière formelle, plusieurs points d’entrée ont été définis selon les fonctionnalités nécessaires, notamment pour les notifications, l’authentification ou encore la gestion de la consommation par exemple :
+L’API a été développée avec Express.js dans une architecture **MERN** (MongoDB, Express, React, Node). L’application expose des ressources RESTful via différents points d’entrée, chacun correspondant à une entité métier bien définie : multiprises, appareils, utilisateurs, consommations, notifications, authentification et contact.
 
-* `/api/notifications`
-* `/api/auth`
-* `/api/consommation`
-
-Nous avons choisi d’utiliser le format kebab-case pour nommer nos endpoints afin de garantir une certaine cohérence. L’API respecte les principes REST : les méthodes HTTP sont utilisées selon leur usage prévu, avec GET pour les consultations, POST pour l’ajout de données, PUT pour les mises à jour, et DELETE pour les suppressions éventuelles. L’API fonctionne aussi bien en local qu’en production grâce à un déploiement sur Render.
+Les endpoints sont regroupés de façon logique sous des chemins du type `/api/<ressource>`. Le nommage suit une convention kebab-case, cohérente avec les bonnes pratiques REST. L’API accepte les méthodes classiques `GET, POST, PUT, DELETE` selon le contexte. Le tout fonctionne en local comme en production (Render).
 
 ## 2. Documentation de l'API
 
@@ -29,11 +25,77 @@ La documentation complète de l’API n’est pas encore finalisée, mais elle e
 
 Chaque route a été pensée pour correspondre à une ressource claire, comme les notifications ou les utilisateurs, mais aucune description formelle n’a encore été rédigée. Les paramètres attendus, les exemples de requêtes, ainsi que les réponses JSON sont pour l’instant uniquement visibles dans les fichiers du backend. Une fois la documentation mise en place, elle inclura pour chaque ressource les méthodes disponibles, les paramètres attendus, des exemples concrets de requêtes, ainsi que les réponses attendues.
 
-## 3. Outils utilisés pour développer et tester l'API 
+### 2.1 `/api/multiprises`
 
-Le développement et les tests de l’API ont été réalisés avec Postman, ce qui a permis de tester facilement les différents endpoints tout au long de l’avancement du projet. L’équipe a également mis en place quelques tests automatisés, bien que la technologie utilisée pour ces tests n’ait pas encore été précisée.
+Description : Gère les multiprises connectées associées à un utilisateur.
 
-Voici un exemple de requête fonctionnelle en production :
+Méthodes disponibles : GET, POST, PUT, DELETE
+
+**Exemple de requête POST :**
+
+```json
+POST /api/multiprises
+{
+  "nom": "Multiprise Bureau",
+  "identifiantUnique": "RASP_3"
+}
+```
+**Exemple de réponse :**
+
+```json
+{
+  "_id": "...",
+  "nom": "Multiprise Bureau",
+  "identifiantUnique": "RASP_3",
+  "statut": "actif"
+}
+```
+### 2.2 `/api/appareils`
+Description : Permet de gérer les appareils branchés sur une multiprise.
+
+Méthodes disponibles : GET, POST, PUT, DELETE
+
+**Exemple de requête POST :**
+
+```json
+POST /api/appareils
+{
+  "nom": "Prise 1 en physique",
+  "multiprise": "ObjectId(...)",
+  "etat": true
+}
+```
+### 2.3 `/api/consommations`
+Description : Gère l'enregistrement et la récupération des données de consommation électrique.
+
+Méthodes disponibles : GET (authentifié)
+
+**Exemple de requête GET :**
+
+```bash
+GET /api/consommations
+Authorization: Bearer <token>
+```
+
+**Exemple de réponse :**
+
+```json
+[
+  {
+    "appareil": "ObjectId(...)",
+    "valeur": 35,
+    "timestamp": "2025-05-30T12:00:00Z"
+  }
+]
+```
+
+### 2.4 `/api/notifications`
+Description : Gère les notifications d’alerte ou informatives envoyées aux utilisateurs.
+
+Méthodes disponibles : POST, GET
+
+**Exemple de requête POST (production) :**
+
 ```bash
 POST https://dev-web-2024.onrender.com/api/notifications/generer-infos
 Content-Type: application/json
@@ -43,3 +105,41 @@ Content-Type: application/json
   "value": 60
 }
 ```
+
+### 2.5 `/api/utilisateurs`
+Description : Permet la gestion des comptes utilisateurs.
+
+Méthodes disponibles : GET, POST, PUT, DELETE
+
+Détails supplémentaires : certaines routes sont protégées par un middleware verifAuthUtilisateur.
+
+### 2.6 `/api/device-auth`
+Description : Routes spécifiques à l’authentification des Raspberry Pi (appairage avec une multiprise).
+
+**Méthodes disponibles** : POST
+
+### 2.7 `/api/contact`
+Description : Permet d’envoyer un message via un formulaire de contact (ex : support utilisateur).
+
+Méthodes disponibles : POST
+
+
+## 3. Outils utilisés pour développer et tester l'API 
+
+L’API a été développée en utilisant Visual Studio Code et testée avec Postman, qui permet d’envoyer des requêtes aux différentes routes et de vérifier les réponses. En production, les tests continuent via l’interface ou des scripts simples.
+
+Des tests automatisés basiques ont été mis en place, mais la technologie exacte (ex. Jest, Supertest) reste à formaliser.
+
+## 4. Exemple de requête fonctionnelle
+Voici un exemple de requête testée en environnement de production, qui fonctionne pleinement et génère une notification informative :
+
+```bash
+POST https://dev-web-2024.onrender.com/api/notifications/generer-infos
+Content-Type: application/json
+
+{
+  "identifiantUnique": "RASP_3",
+  "value": 60
+}
+```
+Cette route est utilisée par les Raspberry Pi connectés pour transmettre la consommation électrique à la plateforme.
