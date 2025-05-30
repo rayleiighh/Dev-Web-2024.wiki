@@ -19,7 +19,6 @@ Ce projet consiste en la conception et la réalisation d'un appareil électroniq
 
 - Client / Utilisateurs cibles : Particuliers et professionnels souhaitant surveiller et gérer leur consommation énergétique.
 
-- Maquettes principales : ...
 
 ## Technologies choisies
 
