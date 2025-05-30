@@ -62,7 +62,7 @@ Envoyer des alertes en cas de surconsommation pour éviter les gaspillages
 ## 2.5. Contraintes 
 Technologies : Première fois de l'utilisation de la stack MERN (MongoDB, Express, React, Node.js).
 
-Documentation : Suivi rigoureux et documentation complète via Notion et GitHub.
+Documentation : Suivi rigoureux et documentation complète via GitHub.
 
 Planning : Livraison progressive 
 
