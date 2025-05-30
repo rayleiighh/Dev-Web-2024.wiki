@@ -3,11 +3,28 @@ Vidéo déposé sur le canal teams et sur [Youtube](https://youtu.be/3IYCpe-y8Ic
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Nous sommes très fiers du résultat obtenu au terme de ces quatre mois de travail : l’ensemble des phases (spécifications, conception, développement, tests et déploiement) a été mené à bien dans les délais impartis. L’équipe est pleinement satisfaite de la qualité fonctionnelle et technique de l’application.
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+Nous avons atteint tous les objectifs : toutes les User Stories prévues ont été implémentées et validées en recette. Le planning a été respecté, aucun jalon n’a été décalé grâce à une gestion rigoureuse des Sprints. Pour la prochaine itération, nous envisageons de renforcer l’expérience utilisateur (UX), d’ajouter un dashboard de statistiques plus riche et de prévoir une phase de tests de charge / performance.
 
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+
+
+### Bugs résiduels & dette technique
+
+Après de longues sessions de tests unitaires, d’intégration et de tests manuels en équipe, nous n’avons pas identifié de « bugs » bloquants ni de régressions critiques en production. La couverture de tests actuelle est de 60 – 70 % sur certaines branches de logique métier, notamment dans les controllers. Il conviendrait de consolider la validation et la sanitation dans les schémas Mongoose via des hooks et des messages d’erreur standardisés. De plus, la gestion des logs gagnerait à être unifiée, en adoptant un préfixe cohérent pour les erreurs (plutôt que de mélanger `❌ …` et `Erreur …`) et en centralisant les logs via une solution comme Winston.
+
+
+
+
+
+### Évolution d’architecture
+
+1. Mise en place d’un middleware JWT mixte (`autoriserAppareils`), afin de réutiliser la même couche d’authentification pour l’utilisateur et l’appareil (device).  
+2. Séparation des responsabilités : extraction des services d’envoi de mail/SMS (`notificationsService`), et factorisation des règles métier dans les `jobs` (génération de notifications info).  
+3. Passage en WebSocket pour les flux de consommation temps réel, ce qui a nécessité de découpler le controller de la logique d’émission d’événements.
+
+Ces ajustements ont amélioré la maintenabilité, la réutilisabilité et la clarté du code ; ils pourront servir de base pour l’ajout futur de fonctionnalités (API publiques, micro-services, etc.).
+
 
 # 2. Points forts du projet
 
