@@ -36,7 +36,6 @@ Ce projet consiste en la conception et la réalisation d'un appareil électroniq
 
    - Raspberry Pi Pico W pour la collecte et la transmission des données.
 
-   - Capteurs de mesure de consommation électrique (ACS712).
 
    - PCB personnalisé pour intégrer le microcontrôleur et les capteurs.
 
