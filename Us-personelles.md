@@ -116,7 +116,8 @@ En tant qu’utilisateur, je souhaite pouvoir personnaliser les paramètres de m
 
 #### Maquette associée
 
-![Capture d'écran 2025-05-30 223255](https://github.com/user-attachments/assets/12ee2515-aa27-4726-9516-4fc7caa5a173)
+![image](https://github.com/user-attachments/assets/b26ca78d-a0e9-42c4-b000-89f3efa843c2)
+
 
 ---
 
@@ -202,6 +203,7 @@ En tant qu’utilisateur connecté, je souhaite accéder à une page dédiée po
 
 ```jsx
 <Route path="/profil" element={user ? <Profil /> : <Navigate to="/login" />} />
+```
 
 ## Zebiri Saad 
 ## US – Authentification, réinitialisation et assistance utilisateur 
