@@ -136,11 +136,11 @@ En tant qu’utilisateur, je souhaite pouvoir personnaliser les paramètres de m
   - US-011 – Personnalisation avancée (profils, planification horaire, etc.)
 
 
-## US-003 – Authentification, réinitialisation et assistance utilisateur
+## US – Authentification, réinitialisation et assistance utilisateur
 
 ### Formulation de l'US
 
-> En tant qu’utilisateur, je souhaite pouvoir me connecter, réinitialiser mon mot de passe en cas d’oubli, et contacter le support, afin d’accéder à mon compte et de résoudre mes problèmes rapidement.
+En tant qu’utilisateur, je souhaite pouvoir me connecter, réinitialiser mon mot de passe en cas d’oubli, et contacter le support, afin d’accéder à mon compte et de résoudre mes problèmes rapidement.
 
 ---
 
@@ -172,14 +172,15 @@ En tant qu’utilisateur, je souhaite pouvoir personnaliser les paramètres de m
 
 #### Page de réinitialisation
 
+![Capture d'écran 2025-05-30 233409](https://github.com/user-attachments/assets/83959229-92fa-456b-abec-d969b01e9cc6)
 ![image](https://github.com/user-attachments/assets/111f41fc-077b-4c93-8855-815ecab72490)
-![Capture d'écran 2025-05-30 233355](https://github.com/user-attachments/assets/5fdc5cc2-4712-40b9-816c-40a1f88908c6)
+
 
 
 
 #### Page contact
 
-![Capture d'écran 2025-05-30 233409](https://github.com/user-attachments/assets/83959229-92fa-456b-abec-d969b01e9cc6)
+![Capture d'écran 2025-05-30 233355](https://github.com/user-attachments/assets/5fdc5cc2-4712-40b9-816c-40a1f88908c6)
 
 ---
 
