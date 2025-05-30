@@ -179,8 +179,10 @@ Permettre à l’utilisateur connecté de consulter et **modifier ses informatio
 
 
 ![image](https://github.com/user-attachments/assets/a81c915a-0442-4b38-bbb1-aef266be53b0)
+![Capture d'écran 2025-05-30 233355](https://github.com/user-attachments/assets/5fdc5cc2-4712-40b9-816c-40a1f88908c6)
 
-![image](https://github.com/user-attachments/assets/af036096-c76a-42bf-92c2-a9b4c83d00af)
+![Capture d'écran 2025-05-30 233409](https://github.com/user-attachments/assets/83959229-92fa-456b-abec-d969b01e9cc6)
+
 
 ![image](https://github.com/user-attachments/assets/111f41fc-077b-4c93-8855-815ecab72490)
 
