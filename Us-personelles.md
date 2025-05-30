@@ -115,7 +115,9 @@ En tant qu’utilisateur, je souhaite pouvoir personnaliser les paramètres de m
 ---
 
 #### Maquette associée
-![image](https://github.com/user-attachments/assets/0674cba6-245d-4468-ac93-8b26486dd6d4)
+
+![Capture d'écran 2025-05-30 223255](https://github.com/user-attachments/assets/12ee2515-aa27-4726-9516-4fc7caa5a173)
+
 ---
 
 #### Critères d’acceptation
@@ -135,8 +137,74 @@ En tant qu’utilisateur, je souhaite pouvoir personnaliser les paramètres de m
 - **Peut être suivie par :**  
   - US-011 – Personnalisation avancée (profils, planification horaire, etc.)
 
+## Zebiri Saad
 
-## US – Authentification, réinitialisation et assistance utilisateur
+## US- Gestion du profil utilisateur
+
+### Formulation de l'US
+
+En tant qu’utilisateur connecté, je souhaite accéder à une page dédiée pour modifier mes informations personnelles (nom, email, mot de passe, photo de profil), afin de maintenir mon compte à jour et sécurisé.
+
+---
+
+### Scénario utilisateur (début → fin)
+
+1. L’utilisateur se connecte à son compte et accède à la page **/profil**.
+2. Il peut consulter ses données actuelles (nom, email, photo).
+3. Il modifie l’un des champs suivants :
+   - Nom
+   - Email (avec envoi d’un email de confirmation)
+   - Photo de profil (via un input `file`)
+4. Il peut également changer son mot de passe :
+   - Il saisit l’ancien mot de passe pour vérification.
+   - Il saisit le nouveau mot de passe et le confirme.
+   - Il peut activer un toggle pour **afficher/masquer** les mots de passe.
+5. Il clique sur le bouton **Enregistrer** :
+   - Les données sont mises à jour.
+   - Un email de confirmation est envoyé si l’email ou le mot de passe a changé.
+   - En cas d’erreur, un message s’affiche à l’écran.
+
+---
+
+### Maquette de la page Profil
+
+![Profil](https://github.com/user-attachments/assets/db4a9a36-6e6f-4696-b531-87d5a7e1c5ba)
+
+---
+
+### Fonctionnalités couvertes
+
+- [x] Affichage des données utilisateur récupérées via JWT (`req.userId`)
+- [x] Mise à jour du nom, email et mot de passe
+- [x] Upload sécurisé de la **photo de profil**
+- [x] Toggle pour afficher/masquer les champs de mot de passe
+- [x] Vérification de l’ancien mot de passe
+- [x] Envoi d’un email de confirmation via `nodemailer`
+- [x] Indicateur de chargement (`loading`) lors de la soumission
+- [x] Redirection et protection de la route `/profil` via l’état `user`
+
+---
+
+### Technologies utilisées
+
+| Frontend (React)                      | Backend (Node.js + Express)                     |
+|--------------------------------------|-------------------------------------------------|
+| `Profil.js` – page principale        | `utilisateurController.js` – méthode `mettreAJourProfil()` |
+| `useState`, `axios`, `toggle`        | `bcrypt` – pour vérifier le mot de passe       |
+| Upload `input[type="file"]`          | `nodemailer` – envoi d'e-mails confirmant les changements |
+| Spinner de chargement sur le bouton  | JWT (`req.userId`) pour sécuriser les actions  |
+
+---
+
+### Sécurité
+
+- Accès protégé à la page `/profil` via route sécurisée :
+
+```jsx
+<Route path="/profil" element={user ? <Profil /> : <Navigate to="/login" />} />
+
+## Zebiri Saad 
+## US – Authentification, réinitialisation et assistance utilisateur 
 
 ### Formulation de l'US
 
@@ -175,10 +243,9 @@ En tant qu’utilisateur, je souhaite pouvoir me connecter, réinitialiser mon m
 ##### Page d'envoie du mail de réinitialisation grâce au mail
 
 ![Capture d'écran 2025-05-30 233409](https://github.com/user-attachments/assets/83959229-92fa-456b-abec-d969b01e9cc6)
-
+--- 
 ##### Page de réinitialisation
 ![image](https://github.com/user-attachments/assets/111f41fc-077b-4c93-8855-815ecab72490)
-
 
 
 #### Page contact
