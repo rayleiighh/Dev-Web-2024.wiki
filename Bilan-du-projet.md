@@ -89,22 +89,22 @@ Cela dit, nous mettions à jour le wiki dès que nécessaire et communiquions ac
 Grâce au déploiement continu et au suivi collectif, chacun avait une vision claire de l’état d’avancement du projet.
 
 
-## Temps consacré au projet 
+## Temps (estimé) consacré au projet 
 
 | Type de tâche     | Mohamed | Rayane | Saad  | Khasan |
 |-------------------|---------|--------|-------|--------|
 | Formation         |   12h   |  12h   |  12h  |  12h   |
-| Analyse US        |   10h   |  10h   |  10h  |  10h   |
-| Réunion           |   15h   |  15h   |  15h  |  15h   |
-| Backend           |   35h   |  20h   |  25h  |  25h   |
+| Analyse US        |   7h   |  7h   |  7h  |  7h   |
+| Réunion           |   30h   |  30h   |  30h  |  30h   |
+| Backend           |   35h   |  30h   |  25h  |  25h   |
 | Backend DB        |   20h   |  15h   |  15h  |  15h   |
 | Backend API       |   20h   |  20h   |  20h  |  15h   |
 | Frontend          |   30h   |  35h   |  30h  |  25h   |
-| Rédaction wiki    |    5h   |   8h   |   8h  |   8h   |
-| Tests & Debug     |   18h   |  18h   |  20h  |  15h   |
-| Déploiement       |   10h   |   8h   |   8h  |   5h   |
-| Support & Design  |    5h   |  10h   |   5h  |  15h   |
-| **Total**         | **180h**|**171h**|**168h**|**160h**|
+| Rédaction wiki    |    6h   |   8h   |   3h  |   3h   |
+| Tests & Debug     |   9h   |  3h   |  3h  |  10h   |
+| Déploiement       |   3h   |   10h   |   3h  |   2h   |
+| Support & Design  |    10h   |  5h   |   5h  |  3h   |
+| **Total**         | **182h**|**175h**|**153h**|**147h**|
 
 
 ## Analyse réflexive
